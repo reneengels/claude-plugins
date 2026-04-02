@@ -1,0 +1,21 @@
+{
+  "name": "custom-claude-plugins",
+  "description": "Improved Skills for Claude Code",
+  "owner": {
+    "name": "Rene Engels",
+    "email": "rene@doutorie.com.br"
+  },
+  "plugins": [
+    {
+      "name": "feature-dev",
+      "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+      "version": "1.0.1",
+      "source": "./plugins/feature-dev",
+      "author": {
+        "name": "Rene Engels",
+        "email": "rene@doutorie.com.br"
+      },
+	  "category": "development"
+    }
+  ]
+}
